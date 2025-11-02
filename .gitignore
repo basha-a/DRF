@@ -1,0 +1,67 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Virtual Environment ===
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# === Django Stuff ===
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static_root/
+node_modules/
+
+# === Environment Variables ===
+# (Important: never commit secrets or keys)
+.env
+*.env
+
+# === IDEs & Editors ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Migrations (optional: keep if you want fresh migrations on clone)
+# Uncomment the next line to ignore all migration files:
+# */migrations/*.py
+# But keep __init__.py
+# !*/migrations/__init__.py
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+
+# === Pytest / Coverage ===
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+coverage.xml
+nosetests.xml
+test-results.xml
+
+# === Build / Packaging ===
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# === JetBrains (PyCharm) ===
+.idea/
+*.iml
+
+# === Jupyter Notebook (if used) ===
+.i
